@@ -42,7 +42,7 @@ social:
   link: https://ise.rpi.edu/people/yue-zhao
 - icon: envelope
   icon_pack: fas
-  link: 'zhaoy23@rpi.edu'  # For a direct email link, use "mailto:test@example.org".
+  link: 'mailto:zhaoy23@rpi.edu'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: "yw2924@columabia.edu"

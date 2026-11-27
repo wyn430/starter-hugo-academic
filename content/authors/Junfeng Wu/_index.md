@@ -42,7 +42,7 @@ social:
   link: https://ise.rpi.edu/people/junfeng-wu
 - icon: envelope
   icon_pack: fas
-  link: 'wuj26@rpi.edu'  # For a direct email link, use "mailto:test@example.org".
+  link: 'mailto:wuj26@rpi.edu'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: "yw2924@columabia.edu"

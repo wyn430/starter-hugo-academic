@@ -42,7 +42,7 @@ social:
   link: https://ise.rpi.edu/people/jiayu-liu-0
 - icon: envelope
   icon_pack: fas
-  link: 'liuj35@rpi.edu'  # For a direct email link, use "mailto:test@example.org".
+  link: 'mailto:liuj35@rpi.edu'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: "yw2924@columabia.edu"

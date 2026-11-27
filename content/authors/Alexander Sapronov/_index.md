@@ -32,6 +32,15 @@ education:
     institution: Rensselaer Polytechnic Institute
     year: 2026
 
+# Social/Academic Networking
+social:
+- icon: user
+  icon_pack: fas
+  link: https://ise.rpi.edu/people/alexander-sapronov
+- icon: envelope
+  icon_pack: fas
+  link: 'mailto:saproa@rpi.edu'
+
 # Organizational groups that you belong to (for People widget)
 user_groups:
 - Ph.D. Students
