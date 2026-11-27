@@ -39,3 +39,16 @@
     border-radius: 6px;
   }
 }
+
+// Award notes under publication entries (home publications section and All Publications page)
+.pub-award {
+  display: inline-block;
+  margin-top: 0.15rem;
+  font-size: 0.9em;
+  font-weight: 600;
+  color: #9a3412;
+}
+
+.dark .pub-award {
+  color: #fdba74;
+}
