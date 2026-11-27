@@ -1,3 +1,7 @@
+---
+title: All Publications
+---
+
 1. _Zhao, Y._, Li, Y., Liu, C., **Wang, Y.**, (2025), [ADs: Active Data-sharing for Data Quality Assurance in Advanced Manufacturing Systems](https://ieeexplore.ieee.org/abstract/document/10994334), IEEE Transactions on Automation Science and Engineering.
 2. _Liu, J._, Mou, S., Gaw, N., **Wang, Y.**, (2025), [GAN-inversion for Unsupervised Industrial 3D Point Cloud Anomaly Detection](https://www.sciencedirect.com/science/article/pii/S0957417425002878), Expert System with Applications.
 3. Yang, J., Jiang, G., **Wang, Y.**, & Chen, Y., (2025). [An Intelligent End-to-End Neural Architecture Search Framework for Electricity Forecasting Model Development](https://pubsonline.informs.org/doi/full/10.1287/ijoc.2023.0034), INFORMS Journal on Computing.
