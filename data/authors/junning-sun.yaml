@@ -8,6 +8,8 @@ role: M.S. Student
 affiliations:
   - name: Rensselaer Polytechnic Institute
     url: https://www.rpi.edu/
+interests:
+  - LLM-assisted Reinforcement Learning
 user_groups:
   - M.S. Students
 weight: 1

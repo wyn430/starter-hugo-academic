@@ -13,6 +13,10 @@ links:
     url: https://ise.rpi.edu/people/miaomiao-feng
   - icon: envelope
     url: mailto:fengm4@rpi.edu
+interests:
+  - Engineering-driven Machine Learning
+  - Multi-agent AI Systems
+  - Reconfigurable Manufacturing Systems
 user_groups:
   - Ph.D. Students
 weight: 4

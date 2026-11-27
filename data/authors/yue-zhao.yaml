@@ -13,6 +13,10 @@ links:
     url: https://ise.rpi.edu/people/yue-zhao
   - icon: envelope
     url: mailto:zhaoy23@rpi.edu
+interests:
+  - Machine Learning
+  - Machine Vision
+  - Data-centric Machine Learning
 user_groups:
   - Ph.D. Students
 weight: 1

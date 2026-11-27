@@ -42,3 +42,11 @@
   #group .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   #group a.aspect-square { width: 6.5rem; height: 6.5rem; }
 }
+
+/* Student profile pages (content/authors/<slug>/_index.md): compact header, tighter and wider sections */
+#student-profile.hbb-section { padding-top: 0.5rem; padding-bottom: 0; }
+#student-profile .resume-biography { padding-top: 2.5rem; padding-bottom: 1rem; }
+:is(#student-experience, #student-education, #student-awards, #student-publications).hbb-section { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+:is(#student-experience, #student-education, #student-awards, #student-publications) .max-w-prose { max-width: 52rem; }
+:is(#student-experience, #student-education, #student-awards, #student-publications) .prose { font-size: 1.0625rem; }
+:is(#student-experience, #student-education, #student-awards, #student-publications) .text-3xl { font-size: 1.6rem; margin-bottom: 0.25rem; }

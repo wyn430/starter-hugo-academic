@@ -13,6 +13,10 @@ links:
     url: https://ise.rpi.edu/people/jiayu-liu-0
   - icon: envelope
     url: mailto:liuj35@rpi.edu
+interests:
+  - Engineering-driven Machine Learning
+  - Quantum Bayesian Optimization
+  - 3D Point Cloud Anomaly Detection
 user_groups:
   - Ph.D. Students
 weight: 2

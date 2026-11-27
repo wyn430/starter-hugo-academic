@@ -13,6 +13,9 @@ links:
     url: https://ise.rpi.edu/people/alexander-sapronov
   - icon: envelope
     url: mailto:saproa@rpi.edu
+interests:
+  - RL/ML Applications for Physical Systems
+  - Bayesian Optimization
 user_groups:
   - Ph.D. Students
 weight: 5

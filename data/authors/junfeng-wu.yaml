@@ -13,6 +13,10 @@ links:
     url: https://ise.rpi.edu/people/junfeng-wu
   - icon: envelope
     url: mailto:wuj26@rpi.edu
+interests:
+  - Engineering-driven Machine Learning
+  - Efficient AI
+  - Spatiotemporal Modeling
 user_groups:
   - Ph.D. Students
 weight: 3
