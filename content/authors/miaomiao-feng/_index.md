@@ -21,8 +21,8 @@ sections:
     content:
       title: Experience
       text: |-
-        * **Graduate Researcher**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Spring 2026 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Multi-agent AI System for Reconfigurable Manufacturing Systems*
-        * **Summer Intern**, IBM Research, Summer 2026
+        * **Graduate Research Assistant**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Spring 2026 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Multi-agent AI System for Reconfigurable Manufacturing Systems*
+        * **Summer Intern**, IBM Research, Summer 2026, through the RPI-IBM Visiting Student Program
     design:
       columns: '1'
   - block: markdown
@@ -35,12 +35,5 @@ sections:
         * **B.S. in Industrial Engineering**, South China University of Technology
     design:
       columns: '1'
-  - block: markdown
-    id: student-awards
-    content:
-      title: Awards
-      text: |-
-        * **RPI-IBM Visiting Student Program** (2026)
-    design:
-      columns: '1'
+
 ---

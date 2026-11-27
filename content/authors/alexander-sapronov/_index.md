@@ -21,7 +21,7 @@ sections:
     content:
       title: Experience
       text: |-
-        * **Graduate Researcher**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2026 to present. Advisor: Dr. Yinan Wang
+        * **Graduate Research Assistant**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2026 to present. Advisor: Dr. Yinan Wang
     design:
       columns: '1'
   - block: markdown

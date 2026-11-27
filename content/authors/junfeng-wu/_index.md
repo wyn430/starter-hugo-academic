@@ -21,7 +21,7 @@ sections:
     content:
       title: Experience
       text: |-
-        * **Graduate Researcher**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2023 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Efficient Machine Learning with Applications to Edge Devices in Manufacturing Systems*
+        * **Graduate Research Assistant**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2023 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Efficient Machine Learning with Applications to Edge Devices in Manufacturing Systems*
     design:
       columns: '1'
   - block: markdown

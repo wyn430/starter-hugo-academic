@@ -21,7 +21,7 @@ sections:
     content:
       title: Experience
       text: |-
-        * **Graduate Researcher**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2022 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Data-Centric Machine Learning Methods for Modeling and Optimization in Complex Physical Systems*
+        * **Graduate Research Assistant**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2022 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Data-Centric Machine Learning Methods for Modeling and Optimization in Complex Physical Systems*
         * **Summer Intern**, Uber, Summer 2026
     design:
       columns: '1'

@@ -21,7 +21,7 @@ sections:
     content:
       title: Experience
       text: |-
-        * **Graduate Researcher**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2022 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Advanced Computing Paradigm for Quality Improvement in Smart Manufacturing*
+        * **Graduate Research Assistant**, Department of Industrial and Systems Engineering, Rensselaer Polytechnic Institute, Fall 2022 to present. Advisor: Dr. Yinan Wang. Dissertation topic: *Advanced Computing Paradigm for Quality Improvement in Smart Manufacturing*
     design:
       columns: '1'
   - block: markdown
