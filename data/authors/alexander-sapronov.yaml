@@ -1,0 +1,18 @@
+schema: hugoblox/author/v1
+slug: alexander-sapronov
+name:
+  display: Alexander Sapronov
+  given: Alexander
+  family: Sapronov
+role: Ph.D. Student
+affiliations:
+  - name: Rensselaer Polytechnic Institute
+    url: https://www.rpi.edu/
+links:
+  - icon: user
+    url: https://ise.rpi.edu/people/alexander-sapronov
+  - icon: envelope
+    url: mailto:saproa@rpi.edu
+user_groups:
+  - Ph.D. Students
+weight: 5

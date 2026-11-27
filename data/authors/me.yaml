@@ -1,0 +1,64 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Yinan Wang
+  given: Yinan
+  family: Wang
+role: Assistant Professor of Industrial and Systems Engineering
+bio: |
+  Yinan Wang is an Assistant Professor of Industrial and Systems Engineering at Rensselaer
+  Polytechnic Institute. His research develops engineering-driven machine learning for complex
+  physical systems and advanced manufacturing.
+affiliations:
+  - name: Rensselaer Polytechnic Institute
+    url: https://www.rpi.edu/
+links:
+  - icon: at-symbol
+    url: mailto:yinanw.rpi@gmail.com
+    label: E-mail Me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?hl=en&user=-vfMhrEAAAAJ
+  - icon: brands/github
+    url: https://github.com/wyn430
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/yinanwang430
+  - icon: academicons/cv
+    url: uploads/resume.pdf
+interests:
+  - Physics-informed Machine Learning
+  - AI-enabled Design and Optimization
+  - Data Quality Assurance
+  - Process Monitoring and Quality Control
+  - Quantum Machine Learning
+  - Advanced Manufacturing
+education:
+  - degree: Ph.D. in Industrial and Systems Engineering
+    institution: Virginia Tech
+    end: 2022-05-31
+  - degree: M.S. in Electrical Engineering
+    institution: Columbia University
+    end: 2019-01-31
+  - degree: B.S. in Electrical Engineering and Automation
+    institution: Xi'an Jiaotong University
+    end: 2017-06-30
+experience:
+  - role: Assistant Professor
+    org: Rensselaer Polytechnic Institute
+    start: 2022-08-01
+    summary: Department of Industrial and Systems Engineering, Troy, NY
+  - role: Graduate Teaching and Research Assistant
+    org: Virginia Tech
+    start: 2019-01-10
+    end: 2022-05-15
+    summary: Grado Department of Industrial and Systems Engineering, Blacksburg, VA
+  - role: Research Intern and External Collaborator
+    org: Lawrence Livermore National Laboratory
+    start: 2021-05-15
+    end: 2022-08-15
+    summary: Livermore, CA
+  - role: Research Intern, Applied Machine Learning Summer Research Fellowship
+    org: Los Alamos National Laboratory
+    start: 2019-06-01
+    end: 2019-08-09
+    summary: Los Alamos, NM

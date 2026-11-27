@@ -1,0 +1,30 @@
+/* Award notes under publication entries (home and All Publications) */
+.pub-award { display: inline-block; margin-top: 0.15rem; font-size: 0.9em; font-weight: 600; color: #9a3412; }
+.dark .pub-award { color: #fdba74; }
+
+/* "See all" links at the end of home sections */
+.see-all { font-weight: 600; text-decoration: none; }
+.see-all:hover { text-decoration: underline; }
+
+/* Visitor map in the footer (layouts/_partials/hooks/footer-start/visitor-map.html) */
+.visitor-map { text-align: center; max-width: 360px; margin: 0 auto 1.5rem; }
+.visitor-map img { max-width: 100%; height: auto; border-radius: 6px; }
+
+/* Wider, slightly smaller text for the list-heavy home sections and the "All ..." pages */
+:is(#news, #publications, #awards, #talks, #teaching) .max-w-prose { max-width: 56rem; }
+:is(#news, #publications, #awards, #talks, #teaching) .prose { font-size: 1.125rem; }
+
+/* Links inside text use the theme colour instead of black underline */
+.prose { --tw-prose-links: var(--color-primary-700); }
+.dark .prose { --tw-prose-invert-links: var(--color-primary-300); }
+.prose a.see-all { text-decoration: none; }
+
+/* Team photos fill their cards (portrait photos were letterboxed) */
+#group img.object-contain { object-fit: cover; object-position: center 25%; }
+
+/* The footer is a flex column; give the auto-width visitor map a real width */
+.visitor-map { width: 360px; }
+
+/* Sponsor logos: the theme gives each logo a fixed 10rem slot, which overflows phones; let slots shrink */
+#sponsors [role="img"], #sponsors a { width: 100%; max-width: 10rem; justify-self: center; }
+#sponsors img { max-width: 100% !important; }

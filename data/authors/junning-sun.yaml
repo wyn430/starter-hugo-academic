@@ -1,0 +1,13 @@
+schema: hugoblox/author/v1
+slug: junning-sun
+name:
+  display: Junning Sun
+  given: Junning
+  family: Sun
+role: M.S. Student
+affiliations:
+  - name: Rensselaer Polytechnic Institute
+    url: https://www.rpi.edu/
+user_groups:
+  - M.S. Students
+weight: 1

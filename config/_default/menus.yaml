@@ -1,29 +1,25 @@
-# Navigation Links
-#   To link a homepage section, use a hash `#` followed by the section's filename in `content/home/`.
-#   The weight parameter defines the order that the links will appear in.
-
 main:
   - name: Home
-    url: '#about'
+    url: /
     weight: 10
   - name: News
-    url: '#news'
+    url: /#news
     weight: 20
   - name: Publications
-    url: '#publications'
+    url: /#publications
     weight: 30
   - name: Group
-    url: '#people'
+    url: /#group
     weight: 40
   - name: Awards
-    url: '#awards'
+    url: /#awards
     weight: 50
   - name: Talks
-    url: '#talks'
+    url: /#talks
     weight: 60
   - name: Teaching
-    url: '#teaching'
+    url: /#teaching
     weight: 70
   - name: Experience
-    url: '#experience'
+    url: /#experience
     weight: 80

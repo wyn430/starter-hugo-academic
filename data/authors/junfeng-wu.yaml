@@ -1,0 +1,18 @@
+schema: hugoblox/author/v1
+slug: junfeng-wu
+name:
+  display: Junfeng Wu
+  given: Junfeng
+  family: Wu
+role: Ph.D. Student
+affiliations:
+  - name: Rensselaer Polytechnic Institute
+    url: https://www.rpi.edu/
+links:
+  - icon: user
+    url: https://ise.rpi.edu/people/junfeng-wu
+  - icon: envelope
+    url: mailto:wuj26@rpi.edu
+user_groups:
+  - Ph.D. Students
+weight: 3

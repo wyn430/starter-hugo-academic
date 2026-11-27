@@ -1,0 +1,18 @@
+schema: hugoblox/author/v1
+slug: yue-zhao
+name:
+  display: Yue Zhao
+  given: Yue
+  family: Zhao
+role: Ph.D. Student
+affiliations:
+  - name: Rensselaer Polytechnic Institute
+    url: https://www.rpi.edu/
+links:
+  - icon: user
+    url: https://ise.rpi.edu/people/yue-zhao
+  - icon: envelope
+    url: mailto:zhaoy23@rpi.edu
+user_groups:
+  - Ph.D. Students
+weight: 1
