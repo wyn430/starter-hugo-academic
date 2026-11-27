@@ -13,6 +13,7 @@ aliases:
   - /manuscript/wood-wasserstein-based-out-of-distribution-detection/
   - /manuscript/st-gasnet-spatiotemporal-prediction-of-atmospheric-dispersion-clouds-using-deep-learning/
   - /manuscript/mvgcn-multi-view-graph-convolutional-neural-network-for-surface-defect-identification-using-3d-point-cloud/
+reading_time: false
 ---
 
 _Name<sup>*</sup>: Equal contribution as co-first author_<br>

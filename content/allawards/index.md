@@ -1,5 +1,6 @@
 ---
 title: All Awards
+reading_time: false
 ---
 
 ## Research Related Awards

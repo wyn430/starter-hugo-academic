@@ -1,5 +1,6 @@
 ---
 title: All News
+reading_time: false
 ---
 
 * **Nov. 2026**: Our research work *Quantum Safe-Set Bayesian Optimization for Quality Improvement in Fuselage Assembly* won the **2026 INFORMS QSR Best Student Paper Award** at the INFORMS Annual Meeting in San Francisco! This work is led by Ph.D. student Jiayu Liu. Congratulations!

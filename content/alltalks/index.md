@@ -1,5 +1,6 @@
 ---
 title: All Talks
+reading_time: false
 ---
 
 ## Invited Talks and Seminars

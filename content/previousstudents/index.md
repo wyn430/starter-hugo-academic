@@ -1,5 +1,6 @@
 ---
 title: Previous Students
+reading_time: false
 ---
 
 ## Master of Engineering (M.Eng.) Students
