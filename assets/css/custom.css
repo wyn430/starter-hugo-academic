@@ -28,3 +28,17 @@
 /* Sponsor logos: the theme gives each logo a fixed 10rem slot, which overflows phones; let slots shrink */
 #sponsors [role="img"], #sponsors a { width: 100%; max-width: 10rem; justify-self: center; }
 #sponsors img { max-width: 100% !important; }
+
+/* Visitor map is private: hidden unless this browser opted in with ?stats=1 (see the footer hook) */
+.visitor-map { display: none; }
+.show-visitor-map .visitor-map { display: block; }
+
+/* Group: denser grid with smaller, round photos */
+#group .grid { grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 1.5rem; }
+#group a.aspect-square { width: 8.5rem; height: 8.5rem; aspect-ratio: auto; margin: 1.5rem auto 0; border-radius: 9999px; }
+#group .p-6 { text-align: center; padding: 1rem 1.25rem 1.25rem; }
+#group .p-6 .flex { justify-content: center; }
+@media (max-width: 40rem) {
+  #group .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  #group a.aspect-square { width: 6.5rem; height: 6.5rem; }
+}

@@ -1,4 +1,15 @@
-{{/* Visitor map (MapMyVisitors) shown at the bottom of every page. */}}
+{{/* Visitor map (MapMyVisitors). It is hidden for everyone and still counts visits.
+     Open any page with ?stats=1 once to show it in that browser; ?stats=0 hides it again. */}}
+<script>
+  (function () {
+    try {
+      var p = new URLSearchParams(window.location.search);
+      if (p.get('stats') === '1') localStorage.setItem('showVisitorMap', '1');
+      if (p.get('stats') === '0') localStorage.removeItem('showVisitorMap');
+      if (localStorage.getItem('showVisitorMap') === '1') document.documentElement.classList.add('show-visitor-map');
+    } catch (e) {}
+  })();
+</script>
 <div class="visitor-map">
   <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=Fn4cCup9Cz7RE4UCBigKhbU1LyF9HP26pil-DgDrQqQ&cl=ffffff&w=a"></script>
 </div>

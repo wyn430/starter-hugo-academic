@@ -1,9 +1,10 @@
 ---
-# To publish author profile pages, remove all the `build` and `cascade` settings below.
+# Profile pages (/authors/<slug>/) are published so the photo and name links on the Group cards work.
+# The /authors/ list page itself stays unpublished.
 build:
   render: never
 cascade:
   build:
-    render: never
+    render: always
     list: always
 ---
