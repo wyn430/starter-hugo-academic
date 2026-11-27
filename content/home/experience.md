@@ -7,7 +7,7 @@ widget: experience
 headless: true
 
 # Order that this section appears on the page.
-weight: 40
+weight: 85
 
 title: Experience
 subtitle:
@@ -29,26 +29,26 @@ experience:
     location: Troy, NY
     date_start: '2022-08-01'
     date_end: ''
-    
-  - title: Graduate Research Assitant
+
+  - title: Graduate Teaching and Research Assistant
     company: Virginia Tech
     company_url: ''
-    location: Virginia
+    location: Blacksburg, VA
     date_start: '2019-01-10'
     date_end: '2022-05-15'
-    
-  - title: Summer Research Intern
-    company: Lawrence Livermore National Lab
+
+  - title: Research Intern and External Collaborator
+    company: Lawrence Livermore National Laboratory
     company_url: ''
-    location: CA
+    location: Livermore, CA
     date_start: '2021-05-15'
-    date_end: '2021-08-09'
-    
-  - title: Summer Research Intern
-    company: Los Alamos National Lab
+    date_end: '2022-08-15'
+
+  - title: Research Intern, Applied Machine Learning Summer Research Fellowship
+    company: Los Alamos National Laboratory
     company_url: ''
-    location: NM
-    date_start: '2019-05-15'
+    location: Los Alamos, NM
+    date_start: '2019-06-01'
     date_end: '2019-08-09'
 
 design:
