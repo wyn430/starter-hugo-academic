@@ -1,0 +1,26 @@
+{{/* Person structured data for search engines, home page only.
+     Built from data/authors/me.yaml, so it stays in sync with the profile. */}}
+{{- if .IsHome -}}
+  {{- $me := index hugo.Data.authors "me" -}}
+  {{- $sameAs := slice -}}
+  {{- range $me.links -}}
+    {{- if hasPrefix .url "http" -}}{{- $sameAs = $sameAs | append .url -}}{{- end -}}
+  {{- end -}}
+  {{- $person := dict
+    "@context" "https://schema.org"
+    "@type" "Person"
+    "name" $me.name.display
+    "givenName" $me.name.given
+    "familyName" $me.name.family
+    "url" site.BaseURL
+    "jobTitle" $me.role
+    "worksFor" (dict "@type" "CollegeOrUniversity" "name" "Rensselaer Polytechnic Institute" "url" "https://www.rpi.edu/")
+    "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "Virginia Tech" "url" "https://vt.edu/")
+    "knowsAbout" $me.interests
+    "sameAs" $sameAs
+  -}}
+  {{- with resources.Get "media/authors/me.jpg" -}}
+    {{- $person = merge $person (dict "image" (.Fill "400x400 Center").Permalink) -}}
+  {{- end -}}
+  <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- end -}}

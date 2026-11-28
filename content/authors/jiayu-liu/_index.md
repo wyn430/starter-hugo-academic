@@ -1,5 +1,6 @@
 ---
 title: Jiayu Liu
+summary: "Jiayu Liu is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on machine learning and quantum optimization for smart manufacturing."
 type: landing
 sections:
   - block: resume-biography-3

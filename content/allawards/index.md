@@ -1,5 +1,7 @@
 ---
 title: All Awards
+summary: "Research, paper, and travel awards received by Dr. Yinan Wang and students at Rensselaer Polytechnic Institute."
+share: false
 reading_time: false
 ---
 

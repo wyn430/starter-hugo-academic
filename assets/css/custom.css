@@ -10,9 +10,49 @@
 .visitor-map { text-align: center; max-width: 360px; margin: 0 auto 1.5rem; }
 .visitor-map img { max-width: 100%; height: auto; border-radius: 6px; }
 
-/* Wider, slightly smaller text for the list-heavy home sections and the "All ..." pages */
-:is(#news, #publications, #awards, #talks, #teaching) .max-w-prose { max-width: 56rem; }
+/* Layout (Nov 2026): larger type and one shared content column.
+   Scaling the root font size enlarges text, spacing and widths together, like a page zoom.
+   Media queries still use the browser's 16px, so the theme's breakpoints do not move. */
+@media (min-width: 1024px) { html { font-size: 17px; } }
+@media (min-width: 1400px) { html { font-size: 18px; } }
+@media (min-width: 1800px) { html { font-size: 19px; } }
+
+/* Every home section uses the same width, so their left edges line up */
+:root { --yw-content: 62rem; }
+#about .resume-biography > .max-w-7xl,
+:is(#news, #publications, #awards, #talks, #teaching) .max-w-prose,
+#group .max-w-7xl,
+#experience .max-w-4xl,
+#sponsors .max-w-7xl { max-width: var(--yw-content); }
+@media (min-width: 768px) {
+  #about .resume-biography > .max-w-7xl,
+  :is(#news, #publications, #awards, #talks, #teaching) .max-w-prose,
+  #group .max-w-7xl,
+  #experience .max-w-4xl,
+  #sponsors .max-w-7xl { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
 :is(#news, #publications, #awards, #talks, #teaching) .prose { font-size: 1.125rem; }
+
+/* "All ..." pages (All News, All Publications, ...): hide the empty docs sidebar on the left, widen the
+   text column next to the "On this page" contents, and use the same type size as the home lists */
+@media (min-width: 1280px) { .page-body .hb-sidebar-container { display: none; } }
+.page-body article > main { max-width: 52rem; }
+.page-body article > main .prose { max-width: none; font-size: 1.125rem; }
+
+/* Hero: less empty space above and below, and the biography fills its column */
+@media (min-width: 1024px) { #about .resume-biography { padding-top: 4rem; padding-bottom: 4rem; } }
+#about .prose { max-width: none; }
+
+/* Markdown blocks use prose-slate (blue-grey); follow the site's neutral grey from the colour pack instead */
+.prose-slate {
+  --tw-prose-body: var(--color-gray-700); --tw-prose-headings: var(--color-gray-900); --tw-prose-lead: var(--color-gray-600);
+  --tw-prose-bold: var(--color-gray-900); --tw-prose-counters: var(--color-gray-500); --tw-prose-bullets: var(--color-gray-300);
+  --tw-prose-hr: var(--color-gray-200); --tw-prose-quotes: var(--color-gray-900); --tw-prose-quote-borders: var(--color-gray-200);
+  --tw-prose-captions: var(--color-gray-500); --tw-prose-code: var(--color-gray-900);
+  --tw-prose-th-borders: var(--color-gray-300); --tw-prose-td-borders: var(--color-gray-200);
+  --tw-prose-invert-body: var(--color-gray-300); --tw-prose-invert-headings: #fff; --tw-prose-invert-bold: #fff;
+  --tw-prose-invert-counters: var(--color-gray-400); --tw-prose-invert-bullets: var(--color-gray-600); --tw-prose-invert-hr: var(--color-gray-700);
+}
 
 /* Links inside text use the theme colour instead of black underline */
 .prose { --tw-prose-links: var(--color-primary-700); }
@@ -25,19 +65,38 @@
 /* The footer is a flex column; give the auto-width visitor map a real width */
 .visitor-map { width: 360px; }
 
-/* Sponsor logos: the theme gives each logo a fixed 10rem slot, which overflows phones; let slots shrink */
-#sponsors [role="img"], #sponsors a { width: 100%; max-width: 10rem; justify-self: center; }
-#sponsors img { max-width: 100% !important; }
+/* Sponsor logos: centred rows of equal boxes (3 + 2 on desktop), each logo scaled to fit its box.
+   The logos sit on white tiles so the JPEG-based ones blend in and dark artwork stays visible in dark mode. */
+#sponsors .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 2.5rem; }
+#sponsors .grid > * { width: 15rem; max-width: 100%; padding: 0; }
+#sponsors img { width: 100% !important; height: 6.5rem !important; max-width: 100% !important; object-fit: contain;
+  background: #fff; border-radius: 0.5rem; padding: 0.5rem 0.75rem; }
+/* The logos block prints its title as a small grey label; match the other section titles */
+#sponsors p.uppercase { font-family: var(--hb-font-heading); font-size: 1.875rem; line-height: 2.25rem; font-weight: 700;
+  text-transform: none; letter-spacing: normal; color: var(--color-gray-900); margin-bottom: 0.75rem; }
+.dark #sponsors p.uppercase { color: #fff; }
+#sponsors p.text-sm { font-size: 1.0625rem; color: var(--color-gray-600); }
+.dark #sponsors p.text-sm { color: var(--color-gray-400); }
+@media (max-width: 640px) {
+  #sponsors .grid { gap: 1rem; }
+  #sponsors .grid > * { width: calc(50% - 0.5rem); }
+  #sponsors img { height: 4.5rem !important; padding: 0.35rem 0.5rem; }
+}
 
 /* Visitor map is private: hidden unless this browser opted in with ?stats=1 (see the footer hook) */
 .visitor-map { display: none; }
 .show-visitor-map .visitor-map { display: block; }
 
 /* Group: denser grid with smaller, round photos */
-#group .grid { grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 1.5rem; }
+#group .grid { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 1.25rem; }
 #group a.aspect-square { width: 8.5rem; height: 8.5rem; aspect-ratio: auto; margin: 1.5rem auto 0; border-radius: 9999px; }
 #group .p-6 { text-align: center; padding: 1rem 1.25rem 1.25rem; }
 #group .p-6 .flex { justify-content: center; }
+/* Equal-height cards with the icon row at the bottom, and a section title the same size as the others */
+#group .grid > .group > div { height: 100%; display: flex; flex-direction: column; }
+#group .p-6 { flex: 1; display: flex; flex-direction: column; }
+#group .p-6 > .border-t { margin-top: auto; justify-content: center; }
+#group h2 { font-size: 1.875rem; line-height: 2.25rem; }
 @media (max-width: 40rem) {
   #group .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   #group a.aspect-square { width: 6.5rem; height: 6.5rem; }

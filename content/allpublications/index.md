@@ -1,5 +1,7 @@
 ---
 title: All Publications
+summary: "Journal and conference publications by Dr. Yinan Wang's research group at Rensselaer Polytechnic Institute on engineering-driven machine learning and advanced manufacturing."
+share: false
 # Old paper pages removed in Nov 2026 redirect here
 aliases:
   - /publication/
@@ -37,7 +39,7 @@ A citation-ranked list is also on [Google Scholar](https://scholar.google.com/ci
 11. **Wang, Y.**, Lutz, T., Yue, X., Du, J. (2025). [SmartFixture: Physics-guided Reinforcement Learning for Automatic Fixture Layout Design in Manufacturing Systems](https://www.tandfonline.com/doi/abs/10.1080/24725854.2024.2401041). *IISE Transactions*.
 12. Yang, J., Jiang, G., **Wang, Y.**, Chen, Y. (2025). [An Intelligent End-to-End Neural Architecture Search Framework for Electricity Forecasting Model Development](https://pubsonline.informs.org/doi/full/10.1287/ijoc.2023.0034). *INFORMS Journal on Computing*.
 13. Zhao, W., **Wang, Y.**, Zhang, J., Liu, Y. (2025). [Parameter Identification and Scanning Pose Optimization for Robotic Vision Measurement System](https://ieeexplore.ieee.org/abstract/document/10679609). *IEEE/ASME Transactions on Mechatronics*.
-14. Li, Y., Liu, Y., **Wang, Y.**, Wang, X. (2024). [A Two-stage Online Robot Inspection Trajectory Planning Method for Unknown Object Based on Point Cloud](https://ieeexplore.ieee.org/abstract/document/10606177). *IEEE Sensors Journal*.
+14. Li, Y., Liu, Y., **Wang, Y.**, Yue, X. (2024). [A Two-Stage Trajectory Planning Method for Online Robotic Quality Measurement](https://doi.org/10.1109/JSEN.2024.3429329). *IEEE Sensors Journal*.
 15. Yang, Y., Ye, Z., **Wang, Y.**, Liu, C., Chen, K. (2024). [Recurrence Analysis of 3D Point Clouds for the Detection of Surface Anomalies in Advanced Manufacturing](https://www.sciencedirect.com/science/article/pii/S2213846324002670). *Manufacturing Letters*.
 16. **Wang, Y.**, Sun, W., Jin, J., Kong, Z., Yue, X. (2024). [WOOD: Wasserstein-based Out-of-Distribution Detection](https://ieeexplore.ieee.org/abstract/document/10302348). *IEEE Transactions on Pattern Analysis and Machine Intelligence*.<br><span class="pub-award">Best Theoretical Paper Award, INFORMS DMDA Workshop (2021); SPES + Q&amp;P Best Student Paper Award, ASA (2022); DAIS Best Track Paper Award, IISE (2022)</span>
 17. Zhao, W., Liu, Y.<sup>#</sup>, **Wang, Y.**<sup>#</sup>, Yue, X. (2023). [Distributed Spot Welding Task Allocation and Sequential Planning for Multi-station Multi-robot Coordinate Assembly Processes](https://link.springer.com/article/10.1007/s00170-023-11750-1). *The International Journal of Advanced Manufacturing Technology*.

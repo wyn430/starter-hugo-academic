@@ -1,5 +1,6 @@
 ---
 title: Junfeng Wu
+summary: "Junfeng Wu is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on efficient machine learning for edge devices in manufacturing."
 type: landing
 sections:
   - block: resume-biography-3

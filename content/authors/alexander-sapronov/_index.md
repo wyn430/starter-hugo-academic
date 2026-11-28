@@ -1,5 +1,6 @@
 ---
 title: Alexander Sapronov
+summary: "Alexander Sapronov is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on reinforcement learning and Bayesian optimization for physical systems."
 type: landing
 sections:
   - block: resume-biography-3

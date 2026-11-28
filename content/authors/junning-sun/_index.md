@@ -1,5 +1,6 @@
 ---
 title: Junning Sun
+summary: "Junning Sun is an M.S. student at Rensselaer Polytechnic Institute in Dr. Yinan Wang's group, and previously worked with the group as an undergraduate researcher on LLM-assisted reinforcement learning for multi-stage assembly."
 type: landing
 sections:
   - block: resume-biography-3

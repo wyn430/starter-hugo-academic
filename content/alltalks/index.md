@@ -1,5 +1,7 @@
 ---
 title: All Talks
+summary: "Invited talks, seminars, and conference presentations by Dr. Yinan Wang, Rensselaer Polytechnic Institute."
+share: false
 reading_time: false
 ---
 

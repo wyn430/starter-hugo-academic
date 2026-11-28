@@ -1,5 +1,6 @@
 ---
 title: Miaomiao Feng
+summary: "Miaomiao Feng is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on multi-agent AI systems for reconfigurable manufacturing."
 type: landing
 sections:
   - block: resume-biography-3

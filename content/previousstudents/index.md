@@ -1,5 +1,7 @@
 ---
 title: Previous Students
+summary: "Former M.Eng. and undergraduate students advised by Dr. Yinan Wang at Rensselaer Polytechnic Institute."
+share: false
 reading_time: false
 ---
 
