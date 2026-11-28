@@ -2,6 +2,12 @@
 .pub-award { display: inline-block; margin-top: 0.15rem; font-size: 0.9em; font-weight: 600; color: #9a3412; }
 .dark .pub-award { color: #fdba74; }
 
+/* "Code" link after a publication: a small outlined pill in the link colour */
+.prose a.pub-code { display: inline-block; margin-left: 0.35rem; padding: 0 0.5rem; font-size: 0.78em; font-weight: 600;
+  line-height: 1.55; border: 1px solid currentColor; border-radius: 9999px; text-decoration: none; vertical-align: 0.08em; }
+.prose a.pub-code:hover { background: var(--color-primary-50); }
+.dark .prose a.pub-code:hover { background: transparent; opacity: 0.85; }
+
 /* "See all" links at the end of home sections */
 .see-all { font-weight: 600; text-decoration: none; }
 .see-all:hover { text-decoration: underline; }

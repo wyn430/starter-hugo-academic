@@ -52,8 +52,8 @@ sections:
     content:
       title: Publications
       text: |-
-        * **Liu, J.**, Liu, C., Rhone, T. D., Wang, Y.<sup>#</sup> (2026). [Quantum Safe-Set Bayesian Optimization for Quality Improvement in Fuselage Assembly](https://arxiv.org/abs/2511.22090). *IISE Transactions* (accepted).<br><span class="pub-award">INFORMS QSR Best Student Paper Award (2026)</span>
-        * **Liu, J.**, Mou, S., Gaw, N., Wang, Y.<sup>#</sup> (2025). [Uni-3DAD: GAN-Inversion Aided Universal 3D Anomaly Detection on Model-free Products](https://www.sciencedirect.com/science/article/pii/S0957417425002878). *Expert Systems with Applications*.
+        * **Liu, J.**, Liu, C., Rhone, T. D., Wang, Y.<sup>#</sup> (2026). [Quantum Safe-Set Bayesian Optimization for Quality Improvement in Fuselage Assembly](https://arxiv.org/abs/2511.22090). *IISE Transactions* (accepted). <a class="pub-code" href="https://github.com/JiayuLiu666/QBO_Fuselage_Assembly">Code</a><br><span class="pub-award">INFORMS QSR Best Student Paper Award (2026)</span>
+        * **Liu, J.**, Mou, S., Gaw, N., Wang, Y.<sup>#</sup> (2025). [Uni-3DAD: GAN-Inversion Aided Universal 3D Anomaly Detection on Model-free Products](https://www.sciencedirect.com/science/article/pii/S0957417425002878). *Expert Systems with Applications*. <a class="pub-code" href="https://github.com/JiayuLiu666/Uni3DAD">Code</a>
         * **Liu, J.**, Bird, T., Nagori, A., Samuel, J., Wang, Y.<sup>#</sup> (2024). [Unsupervised Anomaly Detection Using 3D Point Cloud Data for Model-free Products](https://doi.org/10.1115/MSEC2024-124702). *Proceedings of the ASME Manufacturing Science and Engineering Conference (MSEC 2024)*.
     design:
       columns: '1'

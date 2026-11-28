@@ -48,7 +48,7 @@ sections:
     content:
       title: Publications
       text: |-
-        * **Wu, J.**, Benmeziane, H., El Maghraoui, K., Liu, L., Wang, Y.<sup>#</sup> (2026). [SparseST: Exploiting Data Sparsity in Spatiotemporal Modeling and Prediction](https://doi.org/10.1109/TASE.2026.3741533). *IEEE Transactions on Automation Science and Engineering*.
+        * **Wu, J.**, Benmeziane, H., El Maghraoui, K., Liu, L., Wang, Y.<sup>#</sup> (2026). [SparseST: Exploiting Data Sparsity in Spatiotemporal Modeling and Prediction](https://doi.org/10.1109/TASE.2026.3741533). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/SparseST">Code</a>
     design:
       columns: '1'
 ---
