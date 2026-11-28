@@ -53,7 +53,7 @@ sections:
       title: Publications
       text: |-
         * **Zhao, Y.**, Brown, K., Edelen, A., Gao, Y., Hamwi, E., Hoffstaetter, G. H., Kasparian, A., Kuzovkova, D., Lin, W., Miceli, T., Morris, J., Schram, M., Schoefer, V., Sukhanov, A., Tajne, S., Unger, J., Zeno, K., Wang, Y.<sup>#</sup> (2026). [Active Supervision for AGS Bunch Merging with LLM-based Reinforcement Learning](https://indico.jacow.org/event/95/contributions/14117/). *17th International Particle Accelerator Conference (IPAC'26)*.
-        * **Zhao, Y.**, Li, Y., Liu, C., Wang, Y.<sup>#</sup> (2025). [ADs: Active Data-sharing for Data Quality Assurance in Advanced Manufacturing Systems](https://ieeexplore.ieee.org/abstract/document/10994334). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/ADs">Code</a>
+        * **Zhao, Y.**, Li, Y., Liu, C., Wang, Y.<sup>#</sup> (2026). [ADs: Active Data-Selection for Data Quality Assurance in Data-Sharing Over Advanced Manufacturing Systems](https://ieeexplore.ieee.org/abstract/document/10994334). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/ADs">Code</a>
     design:
       columns: '1'
 ---

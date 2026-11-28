@@ -15,7 +15,7 @@ sections:
       text: |-
         Dr. Yinan Wang is an Assistant Professor in the [Department of Industrial and Systems Engineering](https://ise.rpi.edu/) at [Rensselaer Polytechnic Institute](https://www.rpi.edu/), where he has been on the faculty since 2022. His research develops engineering-driven machine learning methods for complex physical systems, with applications to advanced manufacturing. Current directions include physics-informed surrogate modeling with uncertainty quantification, AI-enabled design and optimization, and data quality assurance and active knowledge sharing in sensing systems. His group's research is supported by NSF, DOE, IBM, and New York State.
 
-        He received the Ph.D. in Industrial and Systems Engineering from the [Grado Department of Industrial and Systems Engineering](https://www.ise.vt.edu/) at [Virginia Tech](https://vt.edu/) in 2022 under the supervision of [Dr. Xiaowei Yue](https://sites.google.com/view/xiaowei-yue). His honors include the IISE Manufacturing and Design Outstanding Young Investigator Award (Runner-up), the ASME CIE Best Ph.D. Dissertation Award, second place in the IISE Pritsker Doctoral Dissertation Award, and two IISE Transactions Best Paper Awards.
+        He received the Ph.D. in Industrial and Systems Engineering from the [Grado Department of Industrial and Systems Engineering](https://www.ise.vt.edu/) at [Virginia Tech](https://vt.edu/) in 2022 under the supervision of [Dr. Xiaowei Yue](https://sites.google.com/view/xiaowei-yue). His honors include the IISE Manufacturing and Design Outstanding Early Career Award (2nd Place), the ASME CIE Best Ph.D. Dissertation Award, second place in the IISE Pritsker Doctoral Dissertation Award, and two IISE Transactions Best Paper Awards.
 
         *Current RPI undergraduate and graduate students interested in machine learning research are welcome to email me or stop by my office at CII 5213.*
       button:
@@ -64,7 +64,7 @@ sections:
         * <ins>Wu, J.</ins>, Benmeziane, H., El Maghraoui, K., Liu, L., **Wang, Y.**<sup>#</sup> (2026). [SparseST: Exploiting Data Sparsity in Spatiotemporal Modeling and Prediction](https://doi.org/10.1109/TASE.2026.3741533). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/SparseST">Code</a>
         * Lutz, T., **Wang, Y.**, Yue, X., Camelio, J. (2026). [Reinforcement Learning for Fuselage Shape Control during Aircraft Assembly](https://www.tandfonline.com/doi/abs/10.1080/24725854.2024.2413136). *IISE Transactions*.
         * **Wang, Y.**<sup>#</sup>, Fernández-Godino, M. G., Gunawardena, N., Lucas, D. D., Yue, X. (2025). [Spatiotemporal Predictions of Toxic Urban Plumes Using Deep Learning](https://doi.org/10.1093/pnasnexus/pgaf198). *PNAS Nexus*.
-        * <ins>Zhao, Y.</ins>, Li, Y., Liu, C., **Wang, Y.**<sup>#</sup> (2025). [ADs: Active Data-sharing for Data Quality Assurance in Advanced Manufacturing Systems](https://ieeexplore.ieee.org/abstract/document/10994334). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/ADs">Code</a>
+        * <ins>Zhao, Y.</ins>, Li, Y., Liu, C., **Wang, Y.**<sup>#</sup> (2026). [ADs: Active Data-Selection for Data Quality Assurance in Data-Sharing Over Advanced Manufacturing Systems](https://ieeexplore.ieee.org/abstract/document/10994334). *IEEE Transactions on Automation Science and Engineering*. <a class="pub-code" href="https://github.com/wyn430/ADs">Code</a>
         * <ins>Liu, J.</ins>, Mou, S., Gaw, N., **Wang, Y.**<sup>#</sup> (2025). [Uni-3DAD: GAN-Inversion Aided Universal 3D Anomaly Detection on Model-free Products](https://www.sciencedirect.com/science/article/pii/S0957417425002878). *Expert Systems with Applications*. <a class="pub-code" href="https://github.com/JiayuLiu666/Uni3DAD">Code</a>
         * **Wang, Y.**, Lutz, T., Yue, X., Du, J. (2025). [SmartFixture: Physics-guided Reinforcement Learning for Automatic Fixture Layout Design in Manufacturing Systems](https://www.tandfonline.com/doi/abs/10.1080/24725854.2024.2401041). *IISE Transactions*. <a class="pub-code" href="https://github.com/wyn430/SmartFixture">Code</a>
         * **Wang, Y.**, Sun, W., Jin, J., Kong, Z., Yue, X. (2024). [WOOD: Wasserstein-based Out-of-Distribution Detection](https://ieeexplore.ieee.org/abstract/document/10302348). *IEEE Transactions on Pattern Analysis and Machine Intelligence*. <a class="pub-code" href="https://github.com/wyn430/WOOD">Code</a><br><span class="pub-award">Best Theoretical Paper Award, INFORMS DMDA Workshop (2021); SPES + Q&amp;P Best Student Paper Award, ASA (2022); DAIS Best Track Paper Award, IISE (2022)</span>
@@ -95,7 +95,7 @@ sections:
     content:
       title: Selected Awards
       text: |-
-        * **Manufacturing and Design Outstanding Young Investigator Award (Runner-up)**, IISE (2026)
+        * **Manufacturing and Design Outstanding Early Career Award (2nd Place)**, IISE (2026)
         * **INFORMS QSR Best Student Paper Award (Winner)**, paper led by Ph.D. student Jiayu Liu (2026)
         * **RPI-BNL Visiting Faculty Fellowship**, Rensselaer Polytechnic Institute and Brookhaven National Laboratory (2026)
         * **Scialog Fellow**, Research Corporation for Science Advancement (RCSA) (2024-2026)

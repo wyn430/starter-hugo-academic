@@ -7,7 +7,7 @@ reading_time: false
 
 ## Research Related Awards
 
-* **Manufacturing and Design Outstanding Young Investigator Award (Runner-up)**, IISE (2026)
+* **Manufacturing and Design Outstanding Early Career Award (2nd Place)**, IISE (2026)
 * **NAMRC 54 Outstanding Reviewer Award**, SME (2026)
 * **RPI-BNL Visiting Faculty Fellowship**, Rensselaer Polytechnic Institute and Brookhaven National Laboratory (2026)
 * **Scialog Fellow**, Research Corporation for Science Advancement (RCSA) (2024-2026)
