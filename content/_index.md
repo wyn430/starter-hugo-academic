@@ -163,8 +163,6 @@ sections:
           image: sponsors/NSF.svg
         - name: U.S. Department of Energy
           image: sponsors/DOE.svg
-        - name: Brookhaven National Laboratory
-          image: sponsors/BNL.svg
         - name: IBM Research
           image: sponsors/IBM.svg
         - name: New York State Empire State Development

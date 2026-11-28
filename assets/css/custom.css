@@ -65,11 +65,15 @@
 /* The footer is a flex column; give the auto-width visitor map a real width */
 .visitor-map { width: 360px; }
 
-/* Sponsor logos: centred rows of equal boxes (3 + 2 on desktop), each logo scaled to fit its box.
+/* Sponsor logos: one row of equal boxes on desktop, two per row below 1024px; each logo scaled to fit its box.
    The logos sit on white tiles so the JPEG-based ones blend in and dark artwork stays visible in dark mode. */
-#sponsors .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 2.5rem; }
-#sponsors .grid > * { width: 15rem; max-width: 100%; padding: 0; }
-#sponsors img { width: 100% !important; height: 6.5rem !important; max-width: 100% !important; object-fit: contain;
+#sponsors .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem 1.5rem; }
+#sponsors .grid > * { width: calc(50% - 0.75rem); max-width: 16rem; padding: 0; }
+@media (min-width: 1024px) {
+  #sponsors .grid { flex-wrap: nowrap; gap: 2rem; }
+  #sponsors .grid > * { flex: 1 1 0; min-width: 0; width: auto; max-width: 14rem; }
+}
+#sponsors img { width: 100% !important; height: 6rem !important; max-width: 100% !important; object-fit: contain;
   background: #fff; border-radius: 0.5rem; padding: 0.5rem 0.75rem; }
 /* The logos block prints its title as a small grey label; match the other section titles */
 #sponsors p.uppercase { font-family: var(--hb-font-heading); font-size: 1.875rem; line-height: 2.25rem; font-weight: 700;
