@@ -47,6 +47,7 @@ sections:
         * **Sep. 2026**: Our research work *SparseST: Exploiting Data Sparsity in Spatiotemporal Modeling and Prediction* is accepted by *IEEE Transactions on Automation Science and Engineering (T-ASE)*! This work is led by Ph.D. student Junfeng Wu. Congratulations!
         * **Aug. 2026**: Welcome Alexander Sapronov, who joins our group as a new Ph.D. student!
         * **Summer 2026**: Ph.D. student Yue Zhao joined **Uber** for a summer internship. Congratulations!
+        * **Summer 2026**: Ph.D. student Miaomiao Feng joined **IBM Research** for a summer internship. Congratulations!
 
         <a class="see-all" href="/allnews/">All news &rarr;</a>
     design:
