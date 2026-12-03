@@ -5,6 +5,7 @@ share: false
 reading_time: false
 ---
 
+* **Dec. 2026**: Junfeng Wu passed the Ph.D. candidacy exam and is now a Ph.D. candidate. Congratulations!
 * **Nov. 2026**: Our research work *Quantum Safe-Set Bayesian Optimization for Quality Improvement in Fuselage Assembly* won the **2026 INFORMS QSR Best Student Paper Award** at the INFORMS Annual Meeting in San Francisco! This work is led by Ph.D. student Jiayu Liu. Congratulations!
 * **Nov. 2026**: Ph.D. students Yue Zhao, Jiayu Liu, Junfeng Wu, and Miaomiao Feng presented their research works at INFORMS Annual Meeting 2026 in San Francisco!
 * **Nov. 2026**: Our group received a new **IBM-RPI Future of Computing Research Collaboration (FCRC) Grant**. Congratulations!

@@ -1,13 +1,13 @@
 ---
 title: Junfeng Wu
-summary: "Junfeng Wu is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on efficient machine learning for edge devices in manufacturing."
+summary: "Junfeng Wu is a Ph.D. candidate in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on efficient machine learning for edge devices in manufacturing."
 type: landing
 sections:
   - block: resume-biography-3
     id: student-profile
     content:
       username: junfeng-wu
-      text: "Junfeng Wu is a Ph.D. student in the Department of Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang. Junfeng's research develops efficient machine learning methods with applications to edge devices in manufacturing systems."
+      text: "Junfeng Wu is a Ph.D. candidate in the Department of Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang. Junfeng's research develops efficient machine learning methods with applications to edge devices in manufacturing systems."
       headings:
         about: About
         interests: Research Interests

@@ -1,13 +1,13 @@
 ---
 title: Yue Zhao
-summary: "Yue Zhao is a Ph.D. student in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on data-centric machine learning for complex physical systems."
+summary: "Yue Zhao is a Ph.D. candidate in Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang, working on data-centric machine learning for complex physical systems."
 type: landing
 sections:
   - block: resume-biography-3
     id: student-profile
     content:
       username: yue-zhao
-      text: "Yue Zhao is a Ph.D. student in the Department of Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang. Yue's research develops data-centric machine learning methods for modeling and optimization in complex physical systems."
+      text: "Yue Zhao is a Ph.D. candidate in the Department of Industrial and Systems Engineering at Rensselaer Polytechnic Institute, advised by Dr. Yinan Wang. Yue's research develops data-centric machine learning methods for modeling and optimization in complex physical systems."
       headings:
         about: About
         interests: Research Interests
