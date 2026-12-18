@@ -48,6 +48,7 @@ sections:
         * **Aug. 2026**: Welcome Alexander Sapronov, who joins our group as a new Ph.D. student!
         * **Summer 2026**: Ph.D. student Yue Zhao joined **Uber** for a summer internship. Congratulations!
         * **Summer 2026**: Ph.D. student Miaomiao Feng joined **IBM Research** for a summer internship. Congratulations!
+        * **July 2026**: **DOE Genesis Mission Award: AI-Driven Digital Twins for Particle Accelerators**. Dr. Yinan Wang leads RPI's contribution to a U.S. Department of Energy (DOE) Genesis Mission Phase I project led by Brookhaven National Laboratory. Read more: [RPI Selected for Two U.S. Department of Energy Genesis Mission Projects](https://news.rpi.edu/2026/07/31/rpi-selected-two-us-department-energy-genesis-mission-projects) (RPI News, July 31, 2026).
 
         <a class="see-all" href="/allnews/">All news &rarr;</a>
     design:
